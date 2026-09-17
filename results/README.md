@@ -12,9 +12,10 @@ estat/file-rule-states.csv
 ../figures/tables/*.csv
 ```
 
-`rulescore-tier1.json`は600件のAI-OFF測定記録である。`file-rule-states.csv`は600ファイル×28ルールの16,800行で、ファイル単位での集計入力です。
+`rulescore-tier1.json`は600件のAI-OFFでの測定記録である。
+`file-rule-states.csv`は600ファイル×28ルールの16,800行で、ファイル単位で上記を集計したもの。
 
-`file-rule-states.csv`の主要列は次のとおりです。
+`file-rule-states.csv`の主要列は次のとおり。
 
 | 列 | 内容 |
 | --- | --- |
@@ -28,11 +29,12 @@ estat/file-rule-states.csv
 | `file_state` | `pass`、`fail`、`abstain`、`no_table`のいずれか |
 | `c1_passed`, `c1_skipped` | 元のC1測定記録との照合値 |
 
-`abstain`と`no_table`は、そのルールの通過率の分母から除外します。標本重みは`rulescore-tier1.json`の`files[].weight`を使用します。
+`abstain`と`no_table`は、そのルールの通過率の分母から除外する。
+標本重みは`rulescore-tier1.json`の`files[].weight`を使用する。
 
 ## レイアウト評価
 
 - `layout/eval-deco.json`: DECOに対する表領域・セルロール評価
 - `layout/eval-tablesense.json`: TableSenseに対する表領域評価
-- `layout/score-sensitivity-injection.json`: 注入したレイアウト摂動に対するルール採点感度
+- `layout/score-sensitivity-injection.json`: レイアウト4隅を移動させた合成データに対するルール採点感度
 - `layout/score-sensitivity-realdata.json`: DECO実データに対するルール採点感度
