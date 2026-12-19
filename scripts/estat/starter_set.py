@@ -143,7 +143,7 @@ def _detect_ext(head: bytes) -> str:
 def download(entry: dict[str, Any], files_dir: Path, *, timeout: float, retries: int) -> dict[str, Any]:
     req = urllib.request.Request(
         entry["representative_url"],
-        headers={"User-Agent": "harunobu-evaluation/starter-set (research; contact repo owner)"},
+        headers={"User-Agent": "harunobu-evaluation-artifacts/1.0"},
     )
     last_error: str | None = None
     for attempt in range(1 + retries):

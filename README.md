@@ -1,6 +1,6 @@
 # harunobu evaluation artifacts
 
-Reproduction code and derived evaluation results for the paper *harunobu: A Software Tool for Checking the Machine Readability of Government Data*.
+Reproduction code and derived evaluation results for the paper *harunobu: A Software Tool for Assessing the Machine Readability of Government Data*.
 
 ## Quick start
 
@@ -24,7 +24,7 @@ just verify              # Validate dependencies, metadata, checksums, and gener
 | `just reproduce-layout` | 必要 | DECOとTableSenseの固定版を取得し、レイアウト評価を実行する |
 | `just verify` | 不要 | 依存関係、メタデータ、チェックサム、リポジトリ構成、生成結果を検査する |
 
-Python依存関係は`uv.lock`、harunobuは`pyproject.toml`に記載したcommitで固定しています。`reproduce-estat`にはLibreOffice、`reproduce-layout`にはLibreOfficeと`bsdtar`が必要である。
+Python依存関係は`uv.lock`、harunobuは`pyproject.toml`に記載したcommitで固定している。`reproduce-estat`にはLibreOffice、`reproduce-layout`にはLibreOfficeと`bsdtar`が必要である。
 
 ## 評価結果
 

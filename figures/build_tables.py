@@ -244,12 +244,12 @@ def build_sensitivity_table() -> None:
 
 
 POPULATION = [
-    ("e-Stat 政府統計(ファイル掲載あり)", 739, "調査", "REPORT-20260717 §2"),
-    ("うち Excel 実体を持つ調査(実効母集団)", 677, "調査", "REPORT-20260717 §2"),
-    ("Excel ファイル", 997_608, "ファイル", "REPORT-20260717 §2"),
-    ("期・地域反復を畳んだテンプレート", 118_793, "テンプレ", "ADR 2026-07-06 §11.1(scheme v2)"),
-    ("抽出フレーム(種別不明の 3 調査を除外)", None, "テンプレ", "tier1-selection.json(セル母数の和)"),
-    ("層化無作為抽出(20 セル×30 件)", None, "テンプレ", "tier1-selection.json"),
+    ("e-Stat 政府統計(ファイル掲載あり)", 739, "調査", "e-Stat catalog enumeration (2026-07)"),
+    ("うち Excel 実体を持つ調査(実効母集団)", 677, "調査", "e-Stat catalog enumeration (2026-07)"),
+    ("Excel ファイル", 997_608, "ファイル", "e-Stat catalog enumeration (2026-07)"),
+    ("期・地域反復を畳んだテンプレート", 118_793, "テンプレ", "data/estat/frame/templates-v2.csv.gz"),
+    ("抽出フレーム(種別不明の 3 調査を除外)", None, "テンプレ", "data/estat/tier1/selection.json (セル母数の和)"),
+    ("層化無作為抽出(20 セル×30 件)", None, "テンプレ", "data/estat/tier1/selection.json"),
 ]
 ORG_ORDER = ["総務省", "経済産業省", "厚生労働省", "農林水産省", "国土交通省", "その他集約"]
 STAT_ORDER = ["基幹統計", "一般統計", "業務統計"]

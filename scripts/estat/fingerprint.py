@@ -354,7 +354,7 @@ def build_report(rows: list[dict[str, Any]], *, spot_n: int = SPOT_CHECK_N) -> d
                 "n_files": sum(len(v) for v in cross_survey.values()),
                 "note": "別調査どうしの一致。構造キーが粗いことによる偽陽性の疑いが強い",
             },
-            "note": "**重複の候補**であって確定ではない(構造キーは粗い)。限界として開示する(ADR §3.2-a)",
+            "note": "**重複の候補**であって確定ではない(構造キーは粗い)。限界として開示する",
         },
         "spot_check_queue": spot_check_queue(rows, n=spot_n),
         "files": rows,
