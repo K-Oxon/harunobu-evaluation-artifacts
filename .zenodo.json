@@ -1,6 +1,6 @@
 {
   "title": "harunobu evaluation artifacts",
-  "description": "Reproducibility scripts and derived evaluation artifacts for harunobu, a software tool for checking the machine readability of government data. Data and documentation are licensed under CC BY 4.0; source code is licensed under the MIT License.",
+  "description": "Reproducibility scripts and derived evaluation artifacts for harunobu, a software tool for assessing the machine readability of government data. Data and documentation are licensed under CC BY 4.0; source code is licensed under the MIT License.",
   "creators": [
     {
       "name": "Okumura, Ken",
